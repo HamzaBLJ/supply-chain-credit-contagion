@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+.venv
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Word / Office documents (academic submission — not for public repo)
+*.docx
+*.doc
+*.xlsx
+*.pptx
+
+# Node (used locally for report generation only)
+node_modules/
+package-lock.json
+package.json
+
+# Logs
+*.log
