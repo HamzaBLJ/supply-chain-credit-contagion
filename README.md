@@ -4,7 +4,6 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
-![Status](https://img.shields.io/badge/Status-Graduation%20Project%202026-orange)
 ![Domain](https://img.shields.io/badge/Domain-Quantitative%20Finance-1F4E79)
 
 ---
